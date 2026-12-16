@@ -1,0 +1,301 @@
+age_group,year,sleep_hours,bedtime,phone_time,sleep_quality,study_late,tired,concentration,late_reason,sleep_hours_num,sleep_quality_num,phone_time_num,bedtime_num,study_late_num,tired_num,concentration_num,gaming,social
+19-20,Other,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Poor,Often,Sometimes,Often,Gaming/Entertainment,1,1,1,4,4,3,4,1,0
+21-22,1st Year,7-8 hours,After 4 AM,30-60 minutes,Good,Never,Sometimes,Rarely,Academic Work,4,4,3,5,1,3,2,0,0
+21-22,1st Year,Less than 5 hours,2 AM-4 AM,30-60 minutes,Poor,Always,Often,Often,Phone/Social Media,1,2,3,4,5,4,4,0,1
+19-20,1st Year,6-7 hours,12 AM-2 AM,30-60 minutes,Very Good,Often,Sometimes,Sometimes,Other/No specific reson,3,5,3,3,4,3,3,0,0
+19-20,1st Year,7-8 hours,Before 10 PM,30-60 minutes,Good,Never,Sometimes,Often,Academic Work,4,4,3,1,1,3,4,0,0
+19-20,1st Year,7-8 hours,10 PM-12 AM,30-60 minutes,Average,Sometimes,Sometimes,Sometimes,Academic Work,4,3,3,2,3,3,3,0,0
+19-20,Other,Less than 5 hours,10 PM-12 AM,15-30 minutes,Very Good,Sometimes,Sometimes,Never,Academic Work,1,5,2,2,3,3,1,0,0
+21-22,Other,More than 8 hours,2 AM-4 AM,15-30 minutes,Good,Always,Sometimes,Sometimes,Academic Work,5,4,2,4,5,3,3,0,0
+19-20,4th Year,7-8 hours,10 PM-12 AM,15-30 minutes,Good,Never,Sometimes,Never,Gaming/Entertainment,4,4,2,2,1,3,1,1,0
+19-20,Other,5-6 hours,10 PM-12 AM,30-60 minutes,Very Poor,Never,Never,Rarely,Other/No specific reson,2,1,3,2,1,1,2,0,0
+19-20,4th Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Good,Never,Never,Rarely,Stress,1,4,3,2,1,1,2,0,0
+21-22,3rd Year,Less than 5 hours,10 PM-12 AM,1-2 hours,Good,Never,Often,Rarely,Stress,1,4,4,2,1,4,2,0,0
+19-20,3rd Year,Less than 5 hours,Before 10 PM,Less than 15 minutes,Good,Never,Never,Always,Gaming/Entertainment,1,4,1,1,1,1,5,1,0
+21-22,1st Year,5-6 hours,Before 10 PM,30-60 minutes,Very Good,Sometimes,Never,Often,Academic Work,2,5,3,1,3,1,4,0,0
+19-20,3rd Year,Less than 5 hours,After 4 AM,Less than 15 minutes,Average,Always,Often,Often,Academic Work,1,3,1,5,5,4,4,0,0
+19-20,1st Year,5-6 hours,2 AM-4 AM,15-30 minutes,Very Good,Never,Sometimes,Rarely,Other/No specific reson,2,5,2,4,1,3,2,0,0
+19-20,4th Year,5-6 hours,12 AM-2 AM,Less than 15 minutes,Average,Always,Never,Rarely,Academic Work,2,3,1,3,5,1,2,0,0
+21-22,Other,7-8 hours,After 4 AM,More than 2 hours,Poor,Never,Never,Never,Academic Work,4,2,5,5,1,1,1,0,0
+21-22,3rd Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Average,Rarely,Sometimes,Often,Other/No specific reson,1,3,1,4,2,3,4,0,0
+19-20,Other,7-8 hours,2 AM-4 AM,15-30 minutes,Very Good,Often,Rarely,Always,Stress,4,5,2,4,4,2,5,0,0
+19-20,3rd Year,Less than 5 hours,Before 10 PM,15-30 minutes,Very Good,Sometimes,Always,Sometimes,Academic Work,1,5,2,1,3,5,3,0,0
+19-20,1st Year,7-8 hours,After 4 AM,Less than 15 minutes,Average,Often,Never,Often,Academic Work,4,3,1,5,4,1,4,0,0
+21-22,3rd Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Very Poor,Always,Sometimes,Never,Academic Work,1,1,3,3,5,3,1,0,0
+21-22,1st Year,5-6 hours,After 4 AM,30-60 minutes,Poor,Never,Always,Rarely,Academic Work,2,2,3,5,1,5,2,0,0
+23+,1st Year,Less than 5 hours,After 4 AM,More than 2 hours,Very Good,Never,Never,Sometimes,Gaming/Entertainment,1,5,5,5,1,1,3,1,0
+21-22,3rd Year,Less than 5 hours,After 4 AM,1-2 hours,Good,Never,Sometimes,Sometimes,Other/No specific reson,1,4,4,5,1,3,3,0,0
+21-22,1st Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Poor,Always,Never,Rarely,Stress,1,1,1,4,5,1,2,0,0
+19-20,2nd Year,Less than 5 hours,After 4 AM,1-2 hours,Good,Never,Sometimes,Never,Academic Work,1,4,4,5,1,3,1,0,0
+19-20,Other,Less than 5 hours,2 AM-4 AM,30-60 minutes,Good,Always,Never,Never,Academic Work,1,4,3,4,5,1,1,0,0
+19-20,4th Year,Less than 5 hours,Before 10 PM,1-2 hours,Average,Never,Sometimes,Sometimes,Academic Work,1,3,4,1,1,3,3,0,0
+21-22,1st Year,Less than 5 hours,2 AM-4 AM,30-60 minutes,Average,Always,Sometimes,Never,Stress,1,3,3,4,5,3,1,0,0
+21-22,1st Year,5-6 hours,10 PM-12 AM,30-60 minutes,Very Poor,Sometimes,Sometimes,Often,Academic Work,2,1,3,2,3,3,4,0,0
+21-22,3rd Year,Less than 5 hours,Before 10 PM,30-60 minutes,Average,Rarely,Never,Sometimes,Other/No specific reson,1,3,3,1,2,1,3,0,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,More than 2 hours,Poor,Never,Never,Never,Gaming/Entertainment,1,2,5,1,1,1,1,1,0
+19-20,1st Year,5-6 hours,After 4 AM,30-60 minutes,Average,Sometimes,Never,Sometimes,Academic Work,2,3,3,5,3,1,3,0,0
+19-20,4th Year,Less than 5 hours,Before 10 PM,More than 2 hours,Very Good,Never,Sometimes,Often,Academic Work,1,5,5,1,1,3,4,0,0
+19-20,3rd Year,6-7 hours,2 AM-4 AM,Less than 15 minutes,Very Good,Never,Never,Never,Stress,3,5,1,4,1,1,1,0,0
+23+,4th Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Very Good,Often,Sometimes,Sometimes,Stress,1,5,1,2,4,3,3,0,0
+19-20,Other,Less than 5 hours,After 4 AM,Less than 15 minutes,Very Poor,Sometimes,Sometimes,Sometimes,Stress,1,1,1,5,3,3,3,0,0
+19-20,4th Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Poor,Sometimes,Always,Never,Academic Work,1,1,1,4,3,5,1,0,0
+19-20,1st Year,5-6 hours,2 AM-4 AM,30-60 minutes,Very Poor,Never,Rarely,Sometimes,Academic Work,2,1,3,4,1,2,3,0,0
+21-22,Other,Less than 5 hours,Before 10 PM,30-60 minutes,Very Poor,Never,Never,Never,Other/No specific reson,1,1,3,1,1,1,1,0,0
+19-20,Other,5-6 hours,12 AM-2 AM,More than 2 hours,Very Poor,Sometimes,Sometimes,Rarely,Academic Work,2,1,5,3,3,3,2,0,0
+21-22,3rd Year,7-8 hours,2 AM-4 AM,More than 2 hours,Good,Often,Sometimes,Never,Gaming/Entertainment,4,4,5,4,4,3,1,1,0
+23+,Other,Less than 5 hours,10 PM-12 AM,More than 2 hours,Very Poor,Sometimes,Never,Sometimes,Academic Work,1,1,5,2,3,1,3,0,0
+23+,1st Year,More than 8 hours,Before 10 PM,30-60 minutes,Very Poor,Never,Sometimes,Never,Academic Work,5,1,3,1,1,3,1,0,0
+19-20,Other,Less than 5 hours,Before 10 PM,More than 2 hours,Poor,Sometimes,Sometimes,Never,Academic Work,1,2,5,1,3,3,1,0,0
+19-20,1st Year,6-7 hours,12 AM-2 AM,30-60 minutes,Average,Rarely,Sometimes,Never,Phone/Social Media,3,3,3,3,2,3,1,0,1
+17-18,4th Year,More than 8 hours,2 AM-4 AM,15-30 minutes,Good,Never,Sometimes,Sometimes,Academic Work,5,4,2,4,1,3,3,0,0
+21-22,1st Year,7-8 hours,10 PM-12 AM,15-30 minutes,Very Poor,Often,Never,Often,Gaming/Entertainment,4,1,2,2,4,1,4,1,0
+21-22,1st Year,More than 8 hours,10 PM-12 AM,15-30 minutes,Average,Sometimes,Never,Sometimes,Gaming/Entertainment,5,3,2,2,3,1,3,1,0
+21-22,4th Year,Less than 5 hours,After 4 AM,15-30 minutes,Average,Often,Never,Often,Other/No specific reson,1,3,2,5,4,1,4,0,0
+19-20,Other,Less than 5 hours,2 AM-4 AM,30-60 minutes,Good,Rarely,Always,Often,Academic Work,1,4,3,4,2,5,4,0,0
+21-22,1st Year,6-7 hours,2 AM-4 AM,15-30 minutes,Good,Never,Never,Often,Gaming/Entertainment,3,4,2,4,1,1,4,1,0
+21-22,4th Year,7-8 hours,After 4 AM,30-60 minutes,Average,Never,Sometimes,Sometimes,Other/No specific reson,4,3,3,5,1,3,3,0,0
+23+,1st Year,Less than 5 hours,10 PM-12 AM,More than 2 hours,Very Poor,Never,Sometimes,Sometimes,Gaming/Entertainment,1,1,5,2,1,3,3,1,0
+21-22,Other,Less than 5 hours,Before 10 PM,More than 2 hours,Very Poor,Sometimes,Never,Sometimes,Gaming/Entertainment,1,1,5,1,3,1,3,1,0
+23+,Other,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Good,Sometimes,Never,Often,Other/No specific reson,1,5,1,4,3,1,4,0,0
+21-22,2nd Year,Less than 5 hours,After 4 AM,30-60 minutes,Very Good,Often,Never,Often,Other/No specific reson,1,5,3,5,4,1,4,0,0
+19-20,3rd Year,7-8 hours,Before 10 PM,Less than 15 minutes,Poor,Sometimes,Never,Never,Academic Work,4,2,1,1,3,1,1,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,30-60 minutes,Very Poor,Rarely,Sometimes,Sometimes,Other/No specific reson,1,1,3,5,2,3,3,0,0
+21-22,Other,Less than 5 hours,10 PM-12 AM,30-60 minutes,Average,Always,Sometimes,Sometimes,Gaming/Entertainment,1,3,3,2,5,3,3,1,0
+19-20,4th Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Poor,Never,Never,Often,Academic Work,1,1,1,4,1,1,4,0,0
+21-22,4th Year,7-8 hours,10 PM-12 AM,30-60 minutes,Average,Sometimes,Never,Never,Other/No specific reson,4,3,3,2,3,1,1,0,0
+21-22,2nd Year,7-8 hours,10 PM-12 AM,30-60 minutes,Very Poor,Never,Sometimes,Rarely,Academic Work,4,1,3,2,1,3,2,0,0
+23+,Other,7-8 hours,10 PM-12 AM,30-60 minutes,Average,Never,Never,Never,Stress,4,3,3,2,1,1,1,0,0
+21-22,3rd Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Average,Sometimes,Sometimes,Never,Stress,1,3,1,4,3,3,1,0,0
+21-22,Other,Less than 5 hours,After 4 AM,Less than 15 minutes,Good,Rarely,Never,Never,Stress,1,4,1,5,2,1,1,0,0
+21-22,4th Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Very Good,Often,Sometimes,Often,Academic Work,1,5,3,3,4,3,4,0,0
+21-22,3rd Year,7-8 hours,12 AM-2 AM,15-30 minutes,Good,Often,Never,Never,Academic Work,4,4,2,3,4,1,1,0,0
+21-22,Other,7-8 hours,Before 10 PM,Less than 15 minutes,Average,Rarely,Sometimes,Often,Other/No specific reson,4,3,1,1,2,3,4,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Rarely,Never,Often,Gaming/Entertainment,1,1,1,2,2,1,4,1,0
+19-20,1st Year,7-8 hours,Before 10 PM,30-60 minutes,Good,Sometimes,Sometimes,Sometimes,Stress,4,4,3,1,3,3,3,0,0
+19-20,1st Year,7-8 hours,Before 10 PM,Less than 15 minutes,Average,Never,Sometimes,Sometimes,Gaming/Entertainment,4,3,1,1,1,3,3,1,0
+21-22,4th Year,5-6 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Always,Never,Often,Academic Work,2,1,1,2,5,1,4,0,0
+19-20,3rd Year,5-6 hours,After 4 AM,More than 2 hours,Very Poor,Sometimes,Sometimes,Always,Academic Work,2,1,5,5,3,3,5,0,0
+19-20,Other,Less than 5 hours,Before 10 PM,30-60 minutes,Very Good,Often,Sometimes,Often,Other/No specific reson,1,5,3,1,4,3,4,0,0
+21-22,3rd Year,7-8 hours,10 PM-12 AM,15-30 minutes,Average,Never,Sometimes,Sometimes,Academic Work,4,3,2,2,1,3,3,0,0
+21-22,3rd Year,7-8 hours,2 AM-4 AM,Less than 15 minutes,Average,Sometimes,Sometimes,Often,Stress,4,3,1,4,3,3,4,0,0
+19-20,4th Year,Less than 5 hours,After 4 AM,30-60 minutes,Very Poor,Never,Sometimes,Often,Gaming/Entertainment,1,1,3,5,1,3,4,1,0
+21-22,Other,6-7 hours,Before 10 PM,30-60 minutes,Very Poor,Always,Never,Sometimes,Academic Work,3,1,3,1,5,1,3,0,0
+21-22,1st Year,Less than 5 hours,After 4 AM,1-2 hours,Very Poor,Never,Sometimes,Often,Stress,1,1,4,5,1,3,4,0,0
+19-20,1st Year,7-8 hours,2 AM-4 AM,More than 2 hours,Average,Sometimes,Never,Sometimes,Academic Work,4,3,5,4,3,1,3,0,0
+19-20,3rd Year,Less than 5 hours,After 4 AM,30-60 minutes,Very Poor,Often,Never,Often,Stress,1,1,3,5,4,1,4,0,0
+21-22,4th Year,7-8 hours,2 AM-4 AM,30-60 minutes,Average,Never,Sometimes,Sometimes,Other/No specific reson,4,3,3,4,1,3,3,0,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,More than 2 hours,Average,Always,Sometimes,Never,Academic Work,1,3,5,1,5,3,1,0,0
+21-22,Other,Less than 5 hours,2 AM-4 AM,30-60 minutes,Very Poor,Sometimes,Never,Never,Stress,1,1,3,4,3,1,1,0,0
+21-22,Other,Less than 5 hours,2 AM-4 AM,1-2 hours,Very Good,Always,Sometimes,Often,Academic Work,1,5,4,4,5,3,4,0,0
+21-22,3rd Year,Less than 5 hours,2 AM-4 AM,1-2 hours,Average,Never,Never,Often,Stress,1,3,4,4,1,1,4,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Average,Often,Sometimes,Often,Other/No specific reson,1,3,3,2,4,3,4,0,0
+21-22,3rd Year,6-7 hours,12 AM-2 AM,30-60 minutes,Average,Often,Always,Often,Stress,3,3,3,3,4,5,4,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,30-60 minutes,Very Poor,Sometimes,Never,Often,Other/No specific reson,1,1,3,5,3,1,4,0,0
+21-22,1st Year,Less than 5 hours,Before 10 PM,More than 2 hours,Very Good,Sometimes,Always,Always,Other/No specific reson,1,5,5,1,3,5,5,0,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,30-60 minutes,Average,Always,Always,Often,Gaming/Entertainment,1,3,3,1,5,5,4,1,0
+17-18,3rd Year,6-7 hours,12 AM-2 AM,30-60 minutes,Average,Often,Sometimes,Often,Other/No specific reson,3,3,3,3,4,3,4,0,0
+19-20,Other,5-6 hours,2 AM-4 AM,15-30 minutes,Poor,Rarely,Never,Never,Other/No specific reson,2,2,2,4,2,1,1,0,0
+21-22,3rd Year,6-7 hours,After 4 AM,30-60 minutes,Average,Sometimes,Rarely,Sometimes,Stress,3,3,3,5,3,2,3,0,0
+19-20,2nd Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Very Poor,Sometimes,Sometimes,Often,Other/No specific reson,1,1,3,2,3,3,4,0,0
+19-20,Other,Less than 5 hours,12 AM-2 AM,Less than 15 minutes,Good,Never,Always,Sometimes,Academic Work,1,4,1,3,1,5,3,0,0
+21-22,3rd Year,7-8 hours,After 4 AM,30-60 minutes,Average,Never,Often,Sometimes,Gaming/Entertainment,4,3,3,5,1,4,3,1,0
+21-22,3rd Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Good,Sometimes,Always,Often,Stress,1,4,3,3,3,5,4,0,0
+19-20,2nd Year,Less than 5 hours,2 AM-4 AM,30-60 minutes,Very Good,Always,Never,Often,Academic Work,1,5,3,4,5,1,4,0,0
+19-20,2nd Year,Less than 5 hours,After 4 AM,More than 2 hours,Very Poor,Sometimes,Often,Sometimes,Stress,1,1,5,5,3,4,3,0,0
+19-20,1st Year,6-7 hours,12 AM-2 AM,30-60 minutes,Very Good,Often,Sometimes,Sometimes,Other/No specific reson,3,5,3,3,4,3,3,0,0
+21-22,1st Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Good,Sometimes,Sometimes,Rarely,Other/No specific reson,1,5,1,4,3,3,2,0,0
+21-22,Other,7-8 hours,12 AM-2 AM,30-60 minutes,Very Poor,Never,Sometimes,Rarely,Academic Work,4,1,3,3,1,3,2,0,0
+19-20,1st Year,5-6 hours,After 4 AM,1-2 hours,Very Poor,Never,Sometimes,Sometimes,Academic Work,2,1,4,5,1,3,3,0,0
+21-22,1st Year,Less than 5 hours,Before 10 PM,More than 2 hours,Very Good,Always,Never,Sometimes,Gaming/Entertainment,1,5,5,1,5,1,3,1,0
+21-22,Other,Less than 5 hours,2 AM-4 AM,15-30 minutes,Very Poor,Never,Never,Often,Academic Work,1,1,2,4,1,1,4,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Never,Sometimes,Rarely,Other/No specific reson,1,1,1,2,1,3,2,0,0
+21-22,3rd Year,6-7 hours,Before 10 PM,More than 2 hours,Very Poor,Always,Never,Sometimes,Academic Work,3,1,5,1,5,1,3,0,0
+19-20,4th Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Average,Sometimes,Sometimes,Sometimes,Stress,1,3,3,2,3,3,3,0,0
+23+,1st Year,5-6 hours,10 PM-12 AM,15-30 minutes,Very Poor,Often,Never,Often,Other/No specific reson,2,1,2,2,4,1,4,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Good,Never,Sometimes,Often,Academic Work,1,4,3,2,1,3,4,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,15-30 minutes,Good,Never,Never,Often,Academic Work,1,4,2,5,1,1,4,0,0
+19-20,4th Year,Less than 5 hours,2 AM-4 AM,1-2 hours,Good,Often,Never,Never,Academic Work,1,4,4,4,4,1,1,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,15-30 minutes,Very Good,Often,Sometimes,Often,Other/No specific reson,1,5,2,5,4,3,4,0,0
+19-20,3rd Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Never,Never,Often,Gaming/Entertainment,1,1,1,2,1,1,4,1,0
+21-22,3rd Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Very Poor,Rarely,Never,Never,Academic Work,1,1,3,2,2,1,1,0,0
+19-20,4th Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Very Poor,Never,Sometimes,Often,Academic Work,1,1,3,3,1,3,4,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,15-30 minutes,Good,Sometimes,Sometimes,Often,Academic Work,1,4,2,2,3,3,4,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,More than 2 hours,Average,Sometimes,Never,Never,Academic Work,1,3,5,5,3,1,1,0,0
+23+,3rd Year,Less than 5 hours,2 AM-4 AM,30-60 minutes,Average,Rarely,Sometimes,Rarely,Gaming/Entertainment,1,3,3,4,2,3,2,1,0
+21-22,3rd Year,Less than 5 hours,Before 10 PM,More than 2 hours,Average,Sometimes,Never,Often,Academic Work,1,3,5,1,3,1,4,0,0
+21-22,Other,7-8 hours,10 PM-12 AM,30-60 minutes,Average,Never,Never,Never,Academic Work,4,3,3,2,1,1,1,0,0
+21-22,2nd Year,6-7 hours,2 AM-4 AM,30-60 minutes,Very Poor,Never,Sometimes,Often,Other/No specific reson,3,1,3,4,1,3,4,0,0
+19-20,1st Year,7-8 hours,12 AM-2 AM,30-60 minutes,Average,Always,Sometimes,Rarely,Academic Work,4,3,3,3,5,3,2,0,0
+21-22,Other,Less than 5 hours,Before 10 PM,Less than 15 minutes,Good,Sometimes,Never,Always,Other/No specific reson,1,4,1,1,3,1,5,0,0
+21-22,Other,6-7 hours,After 4 AM,30-60 minutes,Very Poor,Often,Sometimes,Often,Stress,3,1,3,5,4,3,4,0,0
+19-20,Other,7-8 hours,2 AM-4 AM,Less than 15 minutes,Very Good,Always,Sometimes,Never,Gaming/Entertainment,4,5,1,4,5,3,1,1,0
+19-20,3rd Year,Less than 5 hours,Before 10 PM,Less than 15 minutes,Average,Sometimes,Sometimes,Never,Other/No specific reson,1,3,1,1,3,3,1,0,0
+23+,Other,Less than 5 hours,2 AM-4 AM,30-60 minutes,Good,Always,Never,Always,Academic Work,1,4,3,4,5,1,5,0,0
+21-22,Other,6-7 hours,12 AM-2 AM,15-30 minutes,Good,Sometimes,Never,Sometimes,Other/No specific reson,3,4,2,3,3,1,3,0,0
+21-22,3rd Year,Less than 5 hours,2 AM-4 AM,1-2 hours,Very Poor,Never,Sometimes,Always,Gaming/Entertainment,1,1,4,4,1,3,5,1,0
+19-20,3rd Year,Less than 5 hours,Before 10 PM,Less than 15 minutes,Good,Sometimes,Never,Sometimes,Academic Work,1,4,1,1,3,1,3,0,0
+21-22,1st Year,Less than 5 hours,After 4 AM,Less than 15 minutes,Very Poor,Rarely,Never,Rarely,Other/No specific reson,1,1,1,5,2,1,2,0,0
+19-20,Other,Less than 5 hours,12 AM-2 AM,Less than 15 minutes,Poor,Rarely,Sometimes,Never,Academic Work,1,2,1,3,2,3,1,0,0
+21-22,3rd Year,5-6 hours,After 4 AM,30-60 minutes,Very Poor,Never,Always,Sometimes,Academic Work,2,1,3,5,1,5,3,0,0
+21-22,3rd Year,Less than 5 hours,After 4 AM,30-60 minutes,Poor,Never,Never,Rarely,Academic Work,1,2,3,5,1,1,2,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,15-30 minutes,Average,Rarely,Never,Sometimes,Academic Work,1,3,2,2,2,1,3,0,0
+19-20,3rd Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Average,Sometimes,Never,Often,Other/No specific reson,1,3,3,3,3,1,4,0,0
+19-20,Other,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Average,Rarely,Never,Rarely,Academic Work,1,3,1,2,2,1,2,0,0
+21-22,3rd Year,Less than 5 hours,After 4 AM,More than 2 hours,Very Poor,Never,Sometimes,Rarely,Other/No specific reson,1,1,5,5,1,3,2,0,0
+21-22,1st Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Average,Sometimes,Never,Always,Academic Work,1,3,3,3,3,1,5,0,0
+19-20,2nd Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Good,Never,Often,Often,Academic Work,1,5,1,4,1,4,4,0,0
+19-20,2nd Year,Less than 5 hours,Before 10 PM,30-60 minutes,Average,Rarely,Never,Never,Academic Work,1,3,3,1,2,1,1,0,0
+19-20,3rd Year,7-8 hours,2 AM-4 AM,30-60 minutes,Very Poor,Often,Never,Rarely,Academic Work,4,1,3,4,4,1,2,0,0
+21-22,1st Year,6-7 hours,12 AM-2 AM,30-60 minutes,Average,Often,Never,Rarely,Other/No specific reson,3,3,3,3,4,1,2,0,0
+19-20,1st Year,7-8 hours,Before 10 PM,15-30 minutes,Very Poor,Often,Never,Often,Gaming/Entertainment,4,1,2,1,4,1,4,1,0
+21-22,Other,7-8 hours,After 4 AM,30-60 minutes,Very Good,Never,Sometimes,Sometimes,Gaming/Entertainment,4,5,3,5,1,3,3,1,0
+19-20,3rd Year,Less than 5 hours,10 PM-12 AM,15-30 minutes,Very Good,Never,Sometimes,Often,Academic Work,1,5,2,2,1,3,4,0,0
+19-20,1st Year,5-6 hours,After 4 AM,Less than 15 minutes,Very Poor,Always,Sometimes,Never,Academic Work,2,1,1,5,5,3,1,0,0
+19-20,1st Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Very Poor,Never,Sometimes,Sometimes,Stress,1,1,1,4,1,3,3,0,0
+19-20,2nd Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Very Good,Sometimes,Rarely,Often,Gaming/Entertainment,1,5,1,2,3,2,4,1,0
+21-22,Other,Less than 5 hours,10 PM-12 AM,30-60 minutes,Very Poor,Never,Rarely,Sometimes,Stress,1,1,3,2,1,2,3,0,0
+19-20,4th Year,Less than 5 hours,After 4 AM,15-30 minutes,Average,Often,Never,Sometimes,Other/No specific reson,1,3,2,5,4,1,3,0,0
+23+,1st Year,6-7 hours,2 AM-4 AM,Less than 15 minutes,Good,Never,Sometimes,Sometimes,Other/No specific reson,3,4,1,4,1,3,3,0,0
+21-22,3rd Year,Less than 5 hours,After 4 AM,30-60 minutes,Average,Often,Never,Sometimes,Other/No specific reson,1,3,3,5,4,1,3,0,0
+19-20,4th Year,7-8 hours,Before 10 PM,30-60 minutes,Very Poor,Often,Never,Often,Stress,4,1,3,1,4,1,4,0,0
+19-20,Other,Less than 5 hours,Before 10 PM,15-30 minutes,Average,Always,Rarely,Often,Academic Work,1,3,2,1,5,2,4,0,0
+19-20,Other,7-8 hours,10 PM-12 AM,30-60 minutes,Average,Always,Always,Sometimes,Academic Work,4,3,3,2,5,5,3,0,0
+19-20,Other,5-6 hours,2 AM-4 AM,30-60 minutes,Very Good,Never,Never,Sometimes,Academic Work,2,5,3,4,1,1,3,0,0
+21-22,1st Year,7-8 hours,2 AM-4 AM,30-60 minutes,Very Poor,Always,Often,Sometimes,Other/No specific reson,4,1,3,4,5,4,3,0,0
+21-22,Other,5-6 hours,Before 10 PM,More than 2 hours,Very Poor,Often,Never,Sometimes,Stress,2,1,5,1,4,1,3,0,0
+19-20,2nd Year,6-7 hours,After 4 AM,Less than 15 minutes,Poor,Always,Never,Never,Academic Work,3,2,1,5,5,1,1,0,0
+19-20,1st Year,Less than 5 hours,12 AM-2 AM,More than 2 hours,Average,Never,Never,Always,Academic Work,1,3,5,3,1,1,5,0,0
+21-22,1st Year,5-6 hours,10 PM-12 AM,30-60 minutes,Very Poor,Often,Rarely,Always,Academic Work,2,1,3,2,4,2,5,0,0
+19-20,4th Year,7-8 hours,2 AM-4 AM,15-30 minutes,Very Poor,Sometimes,Always,Rarely,Academic Work,4,1,2,4,3,5,2,0,0
+21-22,Other,Less than 5 hours,10 PM-12 AM,30-60 minutes,Very Good,Rarely,Never,Never,Academic Work,1,5,3,2,2,1,1,0,0
+21-22,3rd Year,6-7 hours,Before 10 PM,1-2 hours,Average,Sometimes,Never,Sometimes,Academic Work,3,3,4,1,3,1,3,0,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,30-60 minutes,Average,Always,Sometimes,Often,Academic Work,1,3,3,1,5,3,4,0,0
+19-20,3rd Year,Less than 5 hours,After 4 AM,15-30 minutes,Average,Sometimes,Never,Often,Academic Work,1,3,2,5,3,1,4,0,0
+19-20,Other,Less than 5 hours,Before 10 PM,Less than 15 minutes,Poor,Always,Never,Sometimes,Gaming/Entertainment,1,2,1,1,5,1,3,1,0
+21-22,Other,Less than 5 hours,2 AM-4 AM,30-60 minutes,Average,Always,Never,Sometimes,Academic Work,1,3,3,4,5,1,3,0,0
+19-20,2nd Year,5-6 hours,After 4 AM,30-60 minutes,Average,Sometimes,Sometimes,Sometimes,Academic Work,2,3,3,5,3,3,3,0,0
+19-20,4th Year,7-8 hours,After 4 AM,30-60 minutes,Very Poor,Often,Never,Often,Stress,4,1,3,5,4,1,4,0,0
+19-20,3rd Year,Less than 5 hours,After 4 AM,30-60 minutes,Very Poor,Always,Never,Never,Other/No specific reson,1,1,3,5,5,1,1,0,0
+23+,4th Year,Less than 5 hours,2 AM-4 AM,More than 2 hours,Very Poor,Never,Never,Often,Stress,1,1,5,4,1,1,4,0,0
+21-22,1st Year,Less than 5 hours,2 AM-4 AM,30-60 minutes,Very Good,Often,Never,Often,Academic Work,1,5,3,4,4,1,4,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,30-60 minutes,Average,Never,Never,Never,Stress,1,3,3,5,1,1,1,0,0
+19-20,2nd Year,7-8 hours,12 AM-2 AM,30-60 minutes,Average,Never,Sometimes,Never,Other/No specific reson,4,3,3,3,1,3,1,0,0
+21-22,2nd Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Average,Never,Never,Often,Phone/Social Media,1,3,1,2,1,1,4,0,1
+19-20,1st Year,5-6 hours,12 AM-2 AM,1-2 hours,Average,Sometimes,Sometimes,Sometimes,Phone/Social Media,2,3,4,3,3,3,3,0,1
+19-20,1st Year,7-8 hours,After 4 AM,More than 2 hours,Good,Never,Sometimes,Rarely,Other/No specific reson,4,4,5,5,1,3,2,0,0
+17-18,1st Year,Less than 5 hours,12 AM-2 AM,More than 2 hours,Good,Always,Always,Always,Other/No specific reson,1,4,5,3,5,5,5,0,0
+19-20,2nd Year,Less than 5 hours,After 4 AM,1-2 hours,Good,Often,Sometimes,Never,Academic Work,1,4,4,5,4,3,1,0,0
+19-20,Other,Less than 5 hours,12 AM-2 AM,1-2 hours,Good,Sometimes,Sometimes,Rarely,Phone/Social Media,1,4,4,3,3,3,2,0,1
+21-22,4th Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Good,Rarely,Sometimes,Never,Phone/Social Media,1,4,3,2,2,3,1,0,1
+19-20,3rd Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Average,Often,Often,Never,Academic Work,1,3,1,2,4,4,1,0,0
+19-20,3rd Year,More than 8 hours,12 AM-2 AM,More than 2 hours,Very Good,Always,Never,Never,Academic Work,5,5,5,3,5,1,1,0,0
+23+,Other,5-6 hours,After 4 AM,30-60 minutes,Very Poor,Often,Never,Often,Gaming/Entertainment,2,1,3,5,4,1,4,1,0
+21-22,Other,Less than 5 hours,10 PM-12 AM,30-60 minutes,Average,Often,Never,Never,Other/No specific reson,1,3,3,2,4,1,1,0,0
+21-22,3rd Year,Less than 5 hours,12 AM-2 AM,1-2 hours,Very Good,Always,Never,Often,Academic Work,1,5,4,3,5,1,4,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Very Poor,Sometimes,Rarely,Sometimes,Academic Work,1,1,3,2,3,2,3,0,0
+21-22,Other,Less than 5 hours,Before 10 PM,30-60 minutes,Very Poor,Always,Often,Always,Phone/Social Media,1,1,3,1,5,4,5,0,1
+21-22,1st Year,Less than 5 hours,Before 10 PM,More than 2 hours,Average,Rarely,Never,Never,Gaming/Entertainment,1,3,5,1,2,1,1,1,0
+19-20,1st Year,7-8 hours,Before 10 PM,More than 2 hours,Very Poor,Often,Never,Sometimes,Academic Work,4,1,5,1,4,1,3,0,0
+19-20,3rd Year,Less than 5 hours,12 AM-2 AM,15-30 minutes,Poor,Often,Sometimes,Sometimes,Academic Work,1,2,2,3,4,3,3,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,Less than 15 minutes,Very Poor,Sometimes,Sometimes,Never,Stress,1,1,1,5,3,3,1,0,0
+19-20,3rd Year,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Sometimes,Never,Never,Gaming/Entertainment,1,1,1,2,3,1,1,1,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,30-60 minutes,Average,Sometimes,Never,Often,Academic Work,1,3,3,1,3,1,4,0,0
+19-20,1st Year,7-8 hours,Before 10 PM,1-2 hours,Very Good,Never,Sometimes,Rarely,Other/No specific reson,4,5,4,1,1,3,2,0,0
+19-20,4th Year,Less than 5 hours,After 4 AM,Less than 15 minutes,Very Poor,Always,Sometimes,Never,Other/No specific reson,1,1,1,5,5,3,1,0,0
+19-20,3rd Year,5-6 hours,After 4 AM,30-60 minutes,Average,Sometimes,Sometimes,Sometimes,Gaming/Entertainment,2,3,3,5,3,3,3,1,0
+21-22,Other,Less than 5 hours,10 PM-12 AM,Less than 15 minutes,Very Good,Always,Sometimes,Never,Academic Work,1,5,1,2,5,3,1,0,0
+23+,4th Year,Less than 5 hours,After 4 AM,15-30 minutes,Very Poor,Always,Never,Never,Gaming/Entertainment,1,1,2,5,5,1,1,1,0
+19-20,Other,Less than 5 hours,Before 10 PM,30-60 minutes,Average,Always,Sometimes,Often,Academic Work,1,3,3,1,5,3,4,0,0
+21-22,3rd Year,Less than 5 hours,12 AM-2 AM,Less than 15 minutes,Average,Never,Sometimes,Rarely,Academic Work,1,3,1,3,1,3,2,0,0
+19-20,1st Year,More than 8 hours,10 PM-12 AM,15-30 minutes,Good,Never,Never,Sometimes,Academic Work,5,4,2,2,1,1,3,0,0
+19-20,Other,7-8 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Always,Sometimes,Rarely,Academic Work,4,1,1,2,5,3,2,0,0
+19-20,3rd Year,7-8 hours,2 AM-4 AM,Less than 15 minutes,Average,Often,Sometimes,Sometimes,Academic Work,4,3,1,4,4,3,3,0,0
+21-22,3rd Year,7-8 hours,12 AM-2 AM,15-30 minutes,Good,Sometimes,Sometimes,Sometimes,Academic Work,4,4,2,3,3,3,3,0,0
+21-22,1st Year,Less than 5 hours,10 PM-12 AM,1-2 hours,Average,Always,Never,Sometimes,Stress,1,3,4,2,5,1,3,0,0
+19-20,1st Year,7-8 hours,2 AM-4 AM,Less than 15 minutes,Very Poor,Sometimes,Never,Never,Academic Work,4,1,1,4,3,1,1,0,0
+19-20,Other,Less than 5 hours,Before 10 PM,Less than 15 minutes,Very Poor,Rarely,Sometimes,Sometimes,Stress,1,1,1,1,2,3,3,0,0
+19-20,3rd Year,Less than 5 hours,Before 10 PM,30-60 minutes,Good,Never,Sometimes,Sometimes,Other/No specific reson,1,4,3,1,1,3,3,0,0
+19-20,3rd Year,7-8 hours,12 AM-2 AM,More than 2 hours,Good,Never,Sometimes,Sometimes,Academic Work,4,4,5,3,1,3,3,0,0
+21-22,1st Year,Less than 5 hours,12 AM-2 AM,Less than 15 minutes,Very Good,Never,Sometimes,Often,Academic Work,1,5,1,3,1,3,4,0,0
+21-22,1st Year,5-6 hours,10 PM-12 AM,More than 2 hours,Average,Often,Always,Sometimes,Other/No specific reson,2,3,5,2,4,5,3,0,0
+19-20,Other,Less than 5 hours,After 4 AM,15-30 minutes,Average,Sometimes,Never,Sometimes,Other/No specific reson,1,3,2,5,3,1,3,0,0
+21-22,Other,Less than 5 hours,2 AM-4 AM,1-2 hours,Average,Always,Never,Often,Other/No specific reson,1,3,4,4,5,1,4,0,0
+21-22,1st Year,6-7 hours,After 4 AM,15-30 minutes,Very Poor,Never,Sometimes,Often,Academic Work,3,1,2,5,1,3,4,0,0
+21-22,3rd Year,Less than 5 hours,2 AM-4 AM,15-30 minutes,Very Poor,Never,Always,Never,Academic Work,1,1,2,4,1,5,1,0,0
+21-22,2nd Year,Less than 5 hours,After 4 AM,15-30 minutes,Good,Never,Never,Never,Other/No specific reson,1,4,2,5,1,1,1,0,0
+21-22,1st Year,5-6 hours,10 PM-12 AM,More than 2 hours,Very Good,Sometimes,Never,Sometimes,Other/No specific reson,2,5,5,2,3,1,3,0,0
+19-20,3rd Year,5-6 hours,After 4 AM,More than 2 hours,Good,Never,Never,Never,Academic Work,2,4,5,5,1,1,1,0,0
+21-22,Other,Less than 5 hours,Before 10 PM,Less than 15 minutes,Good,Always,Always,Sometimes,Academic Work,1,4,1,1,5,5,3,0,0
+19-20,Other,Less than 5 hours,10 PM-12 AM,30-60 minutes,Very Poor,Often,Rarely,Never,Stress,1,1,3,2,4,2,1,0,0
+23+,Other,7-8 hours,10 PM-12 AM,30-60 minutes,Good,Often,Never,Often,Other/No specific reson,4,4,3,2,4,1,4,0,0
+21-22,1st Year,5-6 hours,10 PM-12 AM,More than 2 hours,Average,Never,Never,Rarely,Other/No specific reson,2,3,5,2,1,1,2,0,0
+17-18,1st Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Average,Always,Never,Never,Academic Work,1,3,3,3,5,1,1,0,0
+19-20,1st Year,6-7 hours,10 PM-12 AM,30-60 minutes,Good,Often,Sometimes,Sometimes,Phone/Social Media,3,4,3,2,4,3,3,0,1
+19-20,Other,Less than 5 hours,Before 10 PM,30-60 minutes,Good,Sometimes,Sometimes,Often,Gaming/Entertainment,1,4,3,1,3,3,4,1,0
+19-20,3rd Year,Less than 5 hours,Before 10 PM,Less than 15 minutes,Average,Never,Never,Never,Academic Work,1,3,1,1,1,1,1,0,0
+21-22,3rd Year,Less than 5 hours,After 4 AM,15-30 minutes,Very Poor,Never,Sometimes,Often,Academic Work,1,1,2,5,1,3,4,0,0
+19-20,2nd Year,Less than 5 hours,After 4 AM,Less than 15 minutes,Very Poor,Never,Never,Always,Academic Work,1,1,1,5,1,1,5,0,0
+21-22,1st Year,7-8 hours,2 AM-4 AM,30-60 minutes,Very Poor,Never,Never,Never,Academic Work,4,1,3,4,1,1,1,0,0
+19-20,4th Year,7-8 hours,After 4 AM,15-30 minutes,Average,Rarely,Often,Never,Gaming/Entertainment,4,3,2,5,2,4,1,1,0
+21-22,Other,5-6 hours,After 4 AM,30-60 minutes,Average,Always,Never,Sometimes,Gaming/Entertainment,2,3,3,5,5,1,3,1,0
+19-20,3rd Year,5-6 hours,2 AM-4 AM,30-60 minutes,Very Poor,Rarely,Sometimes,Sometimes,Other/No specific reson,2,1,3,4,2,3,3,0,0
+21-22,4th Year,7-8 hours,2 AM-4 AM,More than 2 hours,Very Poor,Often,Sometimes,Sometimes,Academic Work,4,1,5,4,4,3,3,0,0
+21-22,Other,Less than 5 hours,2 AM-4 AM,30-60 minutes,Very Poor,Sometimes,Never,Never,Stress,1,1,3,4,3,1,1,0,0
+21-22,1st Year,Less than 5 hours,After 4 AM,15-30 minutes,Average,Always,Never,Often,Other/No specific reson,1,3,2,5,5,1,4,0,0
+21-22,Other,7-8 hours,10 PM-12 AM,More than 2 hours,Poor,Rarely,Never,Never,Academic Work,4,2,5,2,2,1,1,0,0
+19-20,3rd Year,Less than 5 hours,12 AM-2 AM,30-60 minutes,Poor,Never,Never,Never,Gaming/Entertainment,1,2,3,3,1,1,1,1,0
+19-20,2nd Year,Less than 5 hours,Before 10 PM,More than 2 hours,Average,Sometimes,Never,Often,Phone/Social Media,1,3,5,1,3,1,4,0,1
+23+,4th Year,5-6 hours,After 4 AM,15-30 minutes,Very Poor,Always,Sometimes,Always,Academic Work,2,1,2,5,5,3,5,0,0
+19-20,4th Year,Less than 5 hours,Before 10 PM,30-60 minutes,Very Poor,Rarely,Often,Sometimes,Stress,1,1,3,1,2,4,3,0,0
+19-20,4th Year,7-8 hours,After 4 AM,Less than 15 minutes,Very Poor,Never,Never,Never,Academic Work,4,1,1,5,1,1,1,0,0
+19-20,Other,5-6 hours,10 PM-12 AM,15-30 minutes,Average,Never,Always,Never,Academic Work,2,3,2,2,1,5,1,0,0
+19-20,Other,Less than 5 hours,After 4 AM,30-60 minutes,Very Good,Never,Never,Rarely,Academic Work,1,5,3,5,1,1,2,0,0
+21-22,4th Year,5-6 hours,12 AM-2 AM,More than 2 hours,Very Poor,Never,Never,Sometimes,Academic Work,2,1,5,3,1,1,3,0,0
+23+,1st Year,Less than 5 hours,After 4 AM,Less than 15 minutes,Very Poor,Never,Sometimes,Sometimes,Stress,1,1,1,5,1,3,3,0,0
+19-20,3rd Year,5-6 hours,2 AM-4 AM,15-30 minutes,Average,Always,Sometimes,Often,Phone/Social Media,2,3,2,4,5,3,4,0,1
+19-20,2nd Year,Less than 5 hours,2 AM-4 AM,30-60 minutes,Good,Never,Sometimes,Rarely,Other/No specific reson,1,4,3,4,1,3,2,0,0
+21-22,1st Year,Less than 5 hours,Before 10 PM,30-60 minutes,Good,Never,Never,Always,Academic Work,1,4,3,1,1,1,5,0,0
+21-22,Other,Less than 5 hours,Before 10 PM,30-60 minutes,Very Poor,Always,Sometimes,Sometimes,Gaming/Entertainment,1,1,3,1,5,3,3,1,0
+21-22,3rd Year,7-8 hours,Before 10 PM,1-2 hours,Average,Never,Never,Sometimes,Other/No specific reson,4,3,4,1,1,1,3,0,0
+21-22,Other,Less than 5 hours,10 PM-12 AM,30-60 minutes,Average,Never,Sometimes,Rarely,Stress,1,3,3,2,1,3,2,0,0
+21-22,1st Year,7-8 hours,10 PM-12 AM,30-60 minutes,Very Poor,Sometimes,Sometimes,Sometimes,Other/No specific reson,4,1,3,2,3,3,3,0,0
+21-22,1st Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Very Good,Often,Never,Often,Stress,1,5,3,2,4,1,4,0,0
+17-18,1st Year,Less than 5 hours,After 4 AM,30-60 minutes,Average,Never,Rarely,Never,Stress,1,3,3,5,1,2,1,0,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,Less than 15 minutes,Poor,Never,Always,Often,Gaming/Entertainment,1,2,1,1,1,5,4,1,0
+21-22,Other,5-6 hours,Before 10 PM,30-60 minutes,Very Poor,Sometimes,Sometimes,Often,Other/No specific reson,2,1,3,1,3,3,4,0,0
+19-20,1st Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Average,Sometimes,Never,Sometimes,Academic Work,1,3,3,2,3,1,3,0,0
+23+,3rd Year,Less than 5 hours,After 4 AM,More than 2 hours,Very Poor,Never,Never,Always,Academic Work,1,1,5,5,1,1,5,0,0
+19-20,3rd Year,Less than 5 hours,After 4 AM,30-60 minutes,Very Poor,Never,Sometimes,Never,Academic Work,1,1,3,5,1,3,1,0,0
+21-22,4th Year,7-8 hours,12 AM-2 AM,15-30 minutes,Average,Never,Sometimes,Sometimes,Stress,4,3,2,3,1,3,3,0,0
+21-22,Other,Less than 5 hours,2 AM-4 AM,30-60 minutes,Poor,Often,Sometimes,Sometimes,Stress,1,2,3,4,4,3,3,0,0
+19-20,1st Year,7-8 hours,After 4 AM,Less than 15 minutes,Average,Sometimes,Sometimes,Sometimes,Academic Work,4,3,1,5,3,3,3,0,0
+21-22,4th Year,5-6 hours,2 AM-4 AM,30-60 minutes,Good,Sometimes,Never,Rarely,Stress,2,4,3,4,3,1,2,0,0
+21-22,Other,6-7 hours,2 AM-4 AM,30-60 minutes,Good,Never,Often,Often,Gaming/Entertainment,3,4,3,4,1,4,4,1,0
+21-22,3rd Year,Less than 5 hours,2 AM-4 AM,30-60 minutes,Average,Never,Rarely,Rarely,Gaming/Entertainment,1,3,3,4,1,2,2,1,0
+21-22,1st Year,6-7 hours,Before 10 PM,Less than 15 minutes,Poor,Rarely,Sometimes,Sometimes,Academic Work,3,2,1,1,2,3,3,0,0
+21-22,Other,Less than 5 hours,Before 10 PM,15-30 minutes,Very Good,Often,Never,Often,Academic Work,1,5,2,1,4,1,4,0,0
+21-22,Other,Less than 5 hours,12 AM-2 AM,30-60 minutes,Good,Never,Sometimes,Rarely,Gaming/Entertainment,1,4,3,3,1,3,2,1,0
+19-20,2nd Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Average,Rarely,Never,Always,Academic Work,1,3,1,4,2,1,5,0,0
+19-20,1st Year,Less than 5 hours,After 4 AM,30-60 minutes,Average,Rarely,Sometimes,Never,Academic Work,1,3,3,5,2,3,1,0,0
+19-20,4th Year,Less than 5 hours,Before 10 PM,15-30 minutes,Average,Always,Sometimes,Never,Academic Work,1,3,2,1,5,3,1,0,0
+19-20,1st Year,Less than 5 hours,2 AM-4 AM,Less than 15 minutes,Average,Often,Always,Sometimes,Gaming/Entertainment,1,3,1,4,4,5,3,1,0
+21-22,4th Year,7-8 hours,12 AM-2 AM,15-30 minutes,Good,Sometimes,Always,Often,Academic Work,4,4,2,3,3,5,4,0,0
+21-22,4th Year,Less than 5 hours,After 4 AM,1-2 hours,Very Poor,Often,Never,Sometimes,Academic Work,1,1,4,5,4,1,3,0,0
+21-22,4th Year,5-6 hours,After 4 AM,15-30 minutes,Very Poor,Always,Always,Often,Academic Work,2,1,2,5,5,5,4,0,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,More than 2 hours,Very Good,Sometimes,Sometimes,Often,Other/No specific reson,1,5,5,1,3,3,4,0,0
+19-20,4th Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Good,Always,Never,Sometimes,Academic Work,1,4,3,2,5,1,3,0,0
+21-22,2nd Year,Less than 5 hours,10 PM-12 AM,30-60 minutes,Good,Sometimes,Sometimes,Rarely,Academic Work,1,4,3,2,3,3,2,0,0
+21-22,3rd Year,7-8 hours,After 4 AM,30-60 minutes,Average,Rarely,Sometimes,Never,Phone/Social Media,4,3,3,5,2,3,1,0,1
+19-20,Other,6-7 hours,After 4 AM,30-60 minutes,Average,Often,Never,Rarely,Academic Work,3,3,3,5,4,1,2,0,0
+21-22,Other,5-6 hours,Before 10 PM,More than 2 hours,Good,Often,Never,Sometimes,Other/No specific reson,2,4,5,1,4,1,3,0,0
+21-22,Other,5-6 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Rarely,Never,Never,Other/No specific reson,2,1,1,2,2,1,1,0,0
+19-20,Other,7-8 hours,Before 10 PM,More than 2 hours,Good,Sometimes,Never,Often,Academic Work,4,4,5,1,3,1,4,0,0
+21-22,Other,5-6 hours,Before 10 PM,More than 2 hours,Very Good,Sometimes,Sometimes,Often,Academic Work,2,5,5,1,3,3,4,0,0
+21-22,3rd Year,5-6 hours,2 AM-4 AM,30-60 minutes,Average,Rarely,Sometimes,Often,Gaming/Entertainment,2,3,3,4,2,3,4,1,0
+21-22,Other,Less than 5 hours,Before 10 PM,30-60 minutes,Very Good,Always,Sometimes,Often,Academic Work,1,5,3,1,5,3,4,0,0
+21-22,1st Year,Less than 5 hours,Before 10 PM,More than 2 hours,Very Poor,Sometimes,Never,Never,Academic Work,1,1,5,1,3,1,1,0,0
+19-20,3rd Year,5-6 hours,Before 10 PM,30-60 minutes,Poor,Often,Often,Sometimes,Other/No specific reson,2,2,3,1,4,4,3,0,0
+19-20,1st Year,Less than 5 hours,Before 10 PM,1-2 hours,Very Poor,Rarely,Often,Sometimes,Stress,1,1,4,1,2,4,3,0,0
+19-20,2nd Year,5-6 hours,12 AM-2 AM,More than 2 hours,Poor,Often,Always,Always,Academic Work,2,2,5,3,4,5,5,0,0
+23+,1st Year,6-7 hours,10 PM-12 AM,Less than 15 minutes,Very Poor,Often,Sometimes,Never,Gaming/Entertainment,3,1,1,2,4,3,1,1,0
+21-22,1st Year,More than 8 hours,2 AM-4 AM,15-30 minutes,Very Poor,Never,Sometimes,Rarely,Academic Work,5,1,2,4,1,3,2,0,0
